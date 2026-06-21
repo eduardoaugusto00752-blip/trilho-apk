@@ -1,0 +1,28 @@
+{
+  "name": "trilho-app",
+  "version": "1.0.0",
+  "description": "TRILHO — estúdio de música no celular. Sequenciador de bateria + sintetizador com 8 instrumentos, tudo via Web Audio API.",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync",
+    "android": "npx cap open android",
+    "ios": "npx cap open ios",
+    "run:android": "npx cap run android",
+    "run:ios": "npx cap run ios",
+    "icons": "npx @capacitor/assets generate"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/haptics": "^7.0.0",
+    "@capacitor/ios": "^7.0.0",
+    "@capacitor/status-bar": "^7.0.0",
+    "@capacitor/splash-screen": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  },
+  "author": "",
+  "license": "UNLICENSED"
+}

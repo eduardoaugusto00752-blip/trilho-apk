@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="32%" r="85%">
+      <stop offset="0%" stop-color="#26242d"/>
+      <stop offset="100%" stop-color="#131217"/>
+    </radialGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb273"/>
+      <stop offset="100%" stop-color="#ff8a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- step sequencer dots motif -->
+  <g opacity="0.35">
+    <rect x="86" y="350" width="34" height="34" rx="7" fill="#4fd1c5"/>
+    <rect x="132" y="350" width="34" height="34" rx="7" fill="#34323c"/>
+    <rect x="178" y="350" width="34" height="34" rx="7" fill="#34323c"/>
+    <rect x="224" y="350" width="34" height="34" rx="7" fill="#4fd1c5"/>
+    <rect x="270" y="350" width="34" height="34" rx="7" fill="#34323c"/>
+    <rect x="316" y="350" width="34" height="34" rx="7" fill="#34323c"/>
+    <rect x="362" y="350" width="34" height="34" rx="7" fill="#4fd1c5"/>
+    <rect x="408" y="350" width="34" height="34" rx="7" fill="#34323c"/>
+  </g>
+  <!-- musical note -->
+  <g transform="translate(150,90)">
+    <path d="M210 0 L210 195 C210 232 178 258 142 258 C108 258 82 234 82 204 C82 174 108 150 142 150 C156 150 168 154 178 161 L178 55 L95 78 L95 230 C95 267 63 293 27 293 C-7 293 -33 269 -33 239 C-33 209 -7 185 27 185 C41 185 53 189 63 196 L63 40 L210 0 Z"
+          fill="url(#amber)"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "appId": "com.trilho.app",
+  "appName": "Trilho",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#131217",
+  "android": {
+    "backgroundColor": "#131217",
+    "allowMixedContent": false
+  },
+  "ios": {
+    "backgroundColor": "#131217",
+    "contentInset": "automatic"
+  },
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#131217",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    }
+  }
+}
